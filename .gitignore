@@ -1,0 +1,17 @@
+# Build output
+/build/
+/adanos/build/
+/out/
+/install/
+CMakeUserPresets.json
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Game files never belong in the repo
+*.pak
+*.p0?
+Gothic3.ttf
