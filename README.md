@@ -7,7 +7,7 @@ with a controller. It works next to Adanos's own controller support and changes 
 
 ![Gothic 3 on the Adanos Engine: hold LB, the wheel opens, point at a slot and let go](docs/screenshots/wheel.webp)
 
-**[Download the latest version](https://github.com/harryheck/gothic3gamepad/releases/latest)** (`G3PadAdanos-1.0.0.zip`),
+**[Download the latest version](https://github.com/harryheck/gothic3itemwheel/releases/latest)** (`G3PadAdanos-1.0.0.zip`),
 then see [Install](#install).
 
 ## What you get
@@ -65,7 +65,7 @@ You need:
 
 Nothing else needs to be installed. Then:
 
-1. Download `G3PadAdanos-1.0.0.zip` from the [releases page](https://github.com/harryheck/gothic3gamepad/releases/latest).
+1. Download `G3PadAdanos-1.0.0.zip` from the [releases page](https://github.com/harryheck/gothic3itemwheel/releases/latest).
 2. Unpack it **into your Adanos folder** or **next to it**. Either way you get a `G3PadAdanos` folder, for
    example `C:\Games\Adanos\G3PadAdanos` or `C:\Games\G3PadAdanos`. Keep the files in it together.
 3. In Adanos's options, set **Display Mode** to **Borderless Window**. The wheel is drawn over the game and
